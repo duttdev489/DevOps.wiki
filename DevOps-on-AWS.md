@@ -28,9 +28,12 @@ Components of a CI/CD Pipeline
 * A request to merge one branch into another.
 
 ### Trunk Based Development (TBD)
+* All work is done on the master branch
+* When the code reaches an agreeable state -tag/release it.
 PROS
 * Very small change
 * Continuous Code Merges
 * Increase delivery throughput
+
 Cons:
 * Many tests
