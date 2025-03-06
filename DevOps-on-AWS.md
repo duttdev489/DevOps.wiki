@@ -13,3 +13,16 @@ Components of a CI/CD Pipeline
 8. Consistency
 9. Integrate Frequently
 
+## Source Control Strategies
+1. Components of Version Control
+2. Strategies of Version Control
+
+### Components of Version Control
+1. Repository 
+*  A centralized place where all components below are part of
+2. Branch
+* a collection of files that has its own version history
+3. Commit
+* a single change on a given branch
+4. Pull Request
+* A request to merge one branch into another.
