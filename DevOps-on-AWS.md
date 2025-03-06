@@ -26,3 +26,11 @@ Components of a CI/CD Pipeline
 * a single change on a given branch
 4. Pull Request
 * A request to merge one branch into another.
+
+### Trunk Based Development (TBD)
+PROS
+* Very small change
+* Continuous Code Merges
+* Increase delivery throughput
+Cons:
+* Many tests
