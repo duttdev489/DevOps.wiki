@@ -39,7 +39,7 @@ PROS
 Cons:
 * Many tests
 
-## GitHub Flow
+### GitHub Flow
 * All work is done on individual branches
 * Branches merged frequently
 
