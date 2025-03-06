@@ -50,3 +50,35 @@ Pros:
  Cons:
 * Master is not always up to date
 * Large changes to master
+
+### Git Flow
+
+* features merge to develop
+* Release branches
+* Feature and hotfix branches
+
+PROS
+* Master is always releasable
+* Strict control
+
+Cons:
+
+* master is not always up to date
+* Large changes to master
+* complicated to enforce
+
+### Environmental Branching
+
+* Branch per environment
+* Changes all to one branch
+* Gradual release to production
+
+PROS:
+* Each env has its own branch
+* Prod is always releasable
+
+Cons:
+* PROD is not always up to date.
+* large changes to prod.
+* Multiple merges per release.
+
