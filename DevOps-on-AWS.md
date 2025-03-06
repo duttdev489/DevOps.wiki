@@ -30,6 +30,7 @@ Components of a CI/CD Pipeline
 ### Trunk Based Development (TBD)
 * All work is done on the master branch
 * When the code reaches an agreeable state -tag/release it.
+
 PROS
 * Very small change
 * Continuous Code Merges
@@ -37,3 +38,15 @@ PROS
 
 Cons:
 * Many tests
+
+## GitHub Flow
+* All work is done on individual branches
+* Branches merged frequently
+
+Pros:
+* Master is always releasable
+* Short lived branches
+
+ Cons:
+* Master is not always up to date
+* Large changes to master
